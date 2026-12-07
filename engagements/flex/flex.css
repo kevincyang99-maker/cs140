@@ -11,9 +11,6 @@ body {
 nav {
     display: flex;
     gap: 20px;
-    /* justify-content: center; */
-    /* justify-content: space-evenly;
-    justify-content: space-between; */
     justify-content: space-around;
 }
 

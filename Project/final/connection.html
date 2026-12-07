@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Career Connect</title>
+        <link rel="stylesheet" href="data.css">
+    </head>
+    <body>
+        <header>
+            <h1>Career Connect</h1>
+            <nav>
+                <a href="index.html" >Home</a>
+                <a href="da.html">Data Analyst</a>
+                <a href="de.html">Data Engineer</a>
+                <a href="ds.html">Data Scientist</a>
+                <a href="comparison.html">Role Comparison</a>
+                <a href="connection.html" class="current">Career Connect</a>
+            </nav>
+        </header>
+        <main>
+            <p>Thank you visiting my website. I hope you enjoy the time on learning data roles</p>
+            <p>If you would like to connect to learn more or to talk about what I, an analyst, can do to improve your business, please leave you contact info on form below.</p>
+            <form action="formprocessing.html" method="post" id="myForm">
+                <fieldset>
+                    <legend>Contact Info</legend>
+                    <div class="form-row">
+                        <label for="name">Full Name</label>
+                        <input id="name" type="text" name="name" placeholder="Name">
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" placeholder="Email">
+                    </div>
+                    <div class="check-row">
+                        <div class="space">Title</div>
+                        <input type="radio" id="male" name="gender" value="Mr.">
+                        <label for="male">Mr.</label>
+
+                        <input type="radio" id="female" name="gender" value="Ms.">
+                        <label for="female">Ms.</label>
+                    </div>
+                    <div class="check-row">
+                        <div class="space"></div>
+                        <input type="checkbox" id="receive" name="skill" value="receive">
+                        <label for="receive"> I want to Receive Regular Update</label>
+                    </div>
+                    <div class="form-row">
+                        <label for="comment">Comment</label>
+                        <textarea id="comment" name="comment" rows="4" cols="40" placeholder="Tell us more about yourself and your thought..."></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="space"></div>
+                        <input type="submit" value="Sign Up">
+                    </div>
+                </fieldset>
+            </form>
+        </main>
+        <script src="formprocessing.js"></script>
+        <footer>
+            &copy; 2026 Kevin Yang
+        </footer>
+    </body>
+</html>
